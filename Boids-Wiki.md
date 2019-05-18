@@ -8,7 +8,29 @@ $ pwd
 /Users/ddye/Projects/boids
 ```
 
+## Build with Browserify
+
+Switcheroo the package.json* files:
+```
+package.json{,_electron}
+package.json{_og,}
+```
+Re-build the `main.js` file:
+```
+(boids) [330]ddye@corax:boids
+$ npm install boids
+```
+
 ## Run in Electron
+
+Switcheroo the package.json* files (if needed).  The one for electron contains:
+```
+  "main": "main.js",
+  ...
+  "scripts": {
+    "start": "electron ."
+```
+Run:
 ```
 (boids) [331]ddye@corax:boids
 $ npm start
