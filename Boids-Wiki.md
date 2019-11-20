@@ -1,6 +1,10 @@
 Welcome to the boids wiki!
 
 # Notes
+
+Upstream project is:
+https://github.com/hughsk/boids
+
 ## Project directory
 ```
 (boids) [330]ddye@corax:boids
